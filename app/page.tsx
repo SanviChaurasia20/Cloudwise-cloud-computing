@@ -1,4 +1,6 @@
 
+import Link from "next/link";
+
 export default function Home() {
   return (
     <main className="min-h-screen bg-slate-100">
@@ -24,9 +26,12 @@ export default function Home() {
           Make smarter cloud decisions and save money.
         </p>
 
-        <button className="bg-blue-700 text-white px-8 py-3 rounded-lg mt-7 hover:bg-blue-800">
+        <Link
+          href="/workload"
+          className="inline-block bg-blue-700 text-white px-8 py-3 rounded-lg mt-7 hover:bg-blue-800"
+        >
           Get Started
-        </button>
+        </Link>
 
       </section>
 
